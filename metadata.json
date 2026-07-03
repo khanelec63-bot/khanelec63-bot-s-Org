@@ -1,0 +1,6 @@
+{
+  "name": "PulseFit Weight & Health AI",
+  "description": "Smart weight loss app featuring AI food calorie measurement, interactive exercise logs, wearable device synchronization, and personalized health coaching.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
